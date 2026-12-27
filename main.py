@@ -1,3 +1,4 @@
+"""Meeting doze excuse: beta-testing the replay function."""
 from pathlib import Path
 
 line = "Sorry, I wasn't asleep, I was beta-testing the meeting's replay function, and honestly the dream had clearer action items."
